@@ -30,7 +30,9 @@
 
     <modules>
         <module>infrastructure/eureka-server</module>
+        <module>services/auth-service</module>
     </modules>
+    
 
     <dependencyManagement>
         <dependencies>
